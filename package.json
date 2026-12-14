@@ -1,0 +1,21 @@
+{
+  "name": "anatomy-model",
+  "version": "1.0.0",
+  "private": true,
+  "description": "医学生向け 3D 人体模型（解剖学ビューア）",
+  "type": "module",
+  "scripts": {
+    "build:content": "node tools/build_catalog.mjs",
+    "build:app": "node tools/build-app.mjs",
+    "build:mesh": "python tools/extract_meshes.py && node tools/build_catalog.mjs && node tools/pack_meshes.mjs",
+    "build": "node tools/build_catalog.mjs && node tools/build-app.mjs",
+    "test": "node tools/verify.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "meshoptimizer": "^1.3.0",
+    "puppeteer-core": "^26.1.0",
+    "three": "^0.187.0",
+    "three-mesh-bvh": "^0.10.1"
+  }
+}

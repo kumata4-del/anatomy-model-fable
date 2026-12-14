@@ -1,0 +1,7 @@
+# 元データ（ダウンロード物・巨大）と中間生成物はコミットしない
+source-data/
+build/
+node_modules/
+.npm-cache/
+.tmp/
+*.log
